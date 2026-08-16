@@ -16,4 +16,4 @@ python3 greet.py
 # Hello, world!
 ```
 
-The script will recieve a name as an argument and print a friendly greeting to standard output.
+The script will receive a name as an argument and print a friendly greeting to standard output.
